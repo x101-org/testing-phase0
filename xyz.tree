@@ -1,0 +1,10 @@
+project/
+├── app.py                   
+├── gemini_parser.py         
+├── schema_utils.py          
+├── config.py                
+├── requirements.txt         
+├── project-documentation.md
+└── examples/               
+    ├── sample.csv          
+    └── schema.json         
