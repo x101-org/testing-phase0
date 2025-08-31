@@ -1,0 +1,16 @@
+order_id,customer_id,region,product,category,sales,profit,order_date
+1001,CUST001,North,Laptop Pro,Electronics,1299.99,389.99,2023-01-15
+1002,CUST002,South,Office Chair,Furniture,249.5,74.85,2023-01-18
+1003,CUST001,North,Wireless Mouse,Electronics,29.99,8.99,2023-01-20
+1004,CUST003,West,Standing Desk,Furniture,599.0,179.7,2023-01-25
+1005,CUST004,East,"Monitor 27""",Electronics,399.99,119.99,2023-01-28
+1006,CUST002,South,Ergonomic Keyboard,Electronics,79.99,23.99,2023-02-02
+1007,CUST005,North,Conference Table,Furniture,1299.99,389.99,2023-02-05
+1008,CUST006,West,Webcam HD,Electronics,149.99,44.99,2023-02-08
+1009,CUST003,West,Office Lamp,Furniture,89.5,26.85,2023-02-12
+1010,CUST007,East,Tablet Pro,Electronics,799.99,239.99,2023-02-15
+1011,CUST008,South,Bookshelf,Furniture,199.99,59.99,2023-02-18
+1012,CUST004,East,Wireless Charger,Electronics,49.99,14.99,2023-02-22
+1013,CUST009,North,Storage Cabinet,Furniture,349.99,104.99,2023-02-25
+1014,CUST010,West,Smart Speaker,Electronics,129.99,38.99,2023-02-28
+1015,CUST001,North,Desk Organizer,Furniture,39.99,11.99,2023-03-03

@@ -1,0 +1,22 @@
+# Phase 0: Data Query Understanding System Requirements
+
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Google Generative AI
+google-generativeai>=0.8.0
+
+# Data processing
+pyyaml>=6.0
+openpyxl>=3.1.0
+
+# Additional utilities
+python-dotenv>=1.0.0
+typing-extensions>=4.8.0
+
+# Development dependencies (optional)
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0

@@ -1,0 +1,80 @@
+{
+  "table_name": "sales_data",
+  "description": "Sales transaction data with customer and product information",
+  "columns": [
+    {
+      "name": "order_id",
+      "type": "integer",
+      "description": "Unique identifier for each order",
+      "nullable": false,
+      "primary_key": true
+    },
+    {
+      "name": "customer_id",
+      "type": "string",
+      "description": "Customer identifier",
+      "nullable": false
+    },
+    {
+      "name": "region",
+      "type": "string",
+      "description": "Geographic region (North, South, East, West)",
+      "nullable": false,
+      "categories": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "name": "product",
+      "type": "string",
+      "description": "Product name",
+      "nullable": false
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "description": "Product category",
+      "nullable": false,
+      "categories": [
+        "Electronics",
+        "Furniture"
+      ]
+    },
+    {
+      "name": "sales",
+      "type": "float",
+      "description": "Sales amount in USD",
+      "nullable": false,
+      "min_value": 0
+    },
+    {
+      "name": "profit",
+      "type": "float",
+      "description": "Profit amount in USD",
+      "nullable": false,
+      "min_value": 0
+    },
+    {
+      "name": "order_date",
+      "type": "datetime",
+      "description": "Date when order was placed",
+      "nullable": false,
+      "format": "YYYY-MM-DD"
+    }
+  ],
+  "relationships": [
+    {
+      "type": "lookup",
+      "description": "Customer data could be linked to customer_master table",
+      "foreign_key": "customer_id"
+    }
+  ],
+  "business_rules": [
+    "Profit should generally be 30% of sales",
+    "Order dates should be within reasonable business timeframes",
+    "Customer IDs follow format CUST###"
+  ]
+}
